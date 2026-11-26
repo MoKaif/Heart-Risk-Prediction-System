@@ -18,7 +18,7 @@ def output():
         
         a = request.form['age']
         a = int(a)
-        a = ((a-0.08)/(82-0.08))
+        # a = ((a-0.08)/(82-0.08))
 
         cpt = request.form['cpt']
         if cpt == "ATA":
